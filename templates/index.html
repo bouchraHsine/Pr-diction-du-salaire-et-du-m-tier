@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Machine Learning Company</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">FSO</div>
+            <nav>
+                <ul>
+                    <li><a href="{{ url_for('home') }}">Home</a></li>
+                    <li><a href="{{ url_for('regression') }}">Regression</a></li>
+                    <li><a href="{{ url_for('classification') }}">Classification</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <h1>Welcome<br>To Machine Learning Company</h1>
+            <p>
+                Bienvenue dans notre projet de prédiction et classification alimenté par l'intelligence artificielle. 
+                Ce système utilise des techniques d'apprentissage supervisé pour prédire le revenu annuel d'un employé 
+                en fonction de ses caractéristiques (âge, éducation, expérience) et classifier les professions à partir 
+                d'images. Idéal pour explorer comment les modèles de machine learning peuvent transformer les données en 
+                informations exploitables et aider à la prise de décision.
+            </p>
+            
+        </main>
+    </div>
+</body>
+</html>

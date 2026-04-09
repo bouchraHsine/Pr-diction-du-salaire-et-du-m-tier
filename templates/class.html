@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classification de Profession</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">FSO</div>
+            <nav>
+                <ul>
+                    <li><a href="{{ url_for('home') }}">Home</a></li>
+                    <li><a href="{{ url_for('regression') }}">Régression</a></li>
+                    <li><a href="{{ url_for('classification') }}">Classification</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <h1>Classification de Profession</h1>
+            <p>
+                Téléchargez une image pour prédire la profession parmi les catégories suivantes : 
+                Ingénieur, Docteur, Chef, Farmer, Firefighter, Judge, Mechanic, Pilot, Police, Waiter.
+            </p>
+            <form action="{{ url_for('classification') }}" method="post" enctype="multipart/form-data">
+                <label for="image">Téléchargez une image :</label><br>
+                <input type="file" name="image" accept="image/*" required><br><br>
+                <button type="submit">Prédire</button>
+            </form>
+            {% if error %}
+                <p style="color: red;">{{ error }}</p>
+            {% endif %}
+        </main>
+    </div>
+</body>
+</html>

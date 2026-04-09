@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Résultat Classification</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">FSO</div>
+            <nav>
+                <ul>
+                    <li><a href="{{ url_for('home') }}">Home</a></li>
+                    <li><a href="{{ url_for('regression') }}">Régression</a></li>
+                    <li><a href="{{ url_for('classification') }}">Classification</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <h1>Résultat de la Classification</h1>
+            <p><h1><strong>Profession prédite :</strong> {{ prediction }}<strong> ,Confiance :</strong> {{ confidence }}%</h1></p>
+            <h2>Graphique des probabilités</h2>
+            <img src="{{ url_for('static', filename=graph_path) }}" alt="Graphique des probabilités">
+        </main>
+    </div>
+</body>
+</html>

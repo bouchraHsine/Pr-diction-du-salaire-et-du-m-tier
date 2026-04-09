@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Résultat</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">FSO</div>
+            <nav>
+                <ul>
+                    <li><a href="{{ url_for('home') }}">Home</a></li>
+                    <li><a href="{{ url_for('regression') }}">Regression</a></li>
+                    <li><a href="{{ url_for('classification') }}">Classification</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <h1>{{ result }}</h1>
+            <h2>Salaire en fonction de l'expérience</h2>
+            <img src="{{ graph2d_path }}" alt="Salaire en fonction de l'expérience">
+            <h2>Salaire moyen en fonction du niveau d'éducation</h2>
+            <img src="{{ graph_education_path }}" alt="Salaire moyen en fonction du niveau d'éducation">
+            
+            <!-- Graphique de la fonction de coût (descente de gradient) -->
+            <div class="graph-container">
+                <h2>Évolution de la fonction de coût</h2>
+                <img src="{{ graph_cost_path }}" alt="Fonction de coût par descente de gradient">
+            </div> 
+            <!-- Dans result.html -->
+
+        </main>
+        
+    </div>
+</body>
+</html>
